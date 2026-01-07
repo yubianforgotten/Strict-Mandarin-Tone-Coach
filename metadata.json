@@ -1,0 +1,7 @@
+{
+  "name": "Mandarin Tone Judge",
+  "description": "A strict Mandarin tone analyzer specifically designed to correct Xinjiang accents.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
